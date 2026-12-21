@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "Run River on local Wi-Fi",
+    "type": "process",
+    "command": "python3",
+    "args": ["${workspaceFolder}/serve.py"],
+    "problemMatcher": [],
+    "group": {"kind": "build", "isDefault": true}
+  }]
+}
