@@ -46,7 +46,7 @@ function moveDealer(i){
   change(()=>{refundBlinds();g.dealer=i;g.fixed=g.demo;postBlinds()})
 }
 function startHand(){
-  g.actions=[];g.closed=false
+  g.actions=[];g.closed=false;g.line=[];g.handID=null
   const ids=orderFrom(g.dealer+(g.demo||g.fixed?0:1),p=>!g.full||p.stack>0)
   g.dealer=ids[0]??g.dealer
   g.fixed=false
